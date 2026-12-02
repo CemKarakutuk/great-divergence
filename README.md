@@ -14,4 +14,4 @@ Prepared by Cem Karakütük · Not investment advice. Built to map fund-related 
 
 ---
 
-**TR** — Borsa İstanbul, TEFAS fonları ve dünya piyasaları için istatistiksel bir platform: yatırım fonlarının portföylerindeki hisselerin piyasadan ne zaman ve ne kadar ayrıştığını inceliyor. Bu repo yalnız public siteyi içerir: araştırma yazıları, metodoloji ve yerel sürümden alınmış demo PNG'ler. Veri, arşiv ya da sonuç paketi paylaşılmaz; site yeniden hesaplama yapmaz.
+**TR** — Borsa İstanbul, TEFAS fonları ve dünya piyasaları için istatistiksel bir platform: yatırım fonlarının portföylerindeki hisselerin piyasadan ne zaman ve ne kadar ayrıştığını inceliyor. Bu repo yalnız public siteyi içerir: araştırma yazıları, metodoloji ve yerel sürümden alınmış demo PNG'ler. Veri, arşiv ya da sonuç paketi paylaşılmaz.
